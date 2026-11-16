@@ -80,3 +80,6 @@ implement, and do not document one the README does not mention.
 
 Open an issue with the prompt you sent, the answer you got, and the answer you
 expected. A behaviour bug without a reproducible prompt is hard to fix.
+
+For a security issue, do not open a public issue. Follow `SECURITY.md`
+instead. Behaviour in this repository is covered by `CODE_OF_CONDUCT.md`.
